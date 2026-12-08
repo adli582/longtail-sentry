@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Sentry — Solana wallet sentinel</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #0e1116; color: #e6e9ef; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.05rem; margin-top: 2rem; border-bottom: 1px solid #2a2f3a; padding-bottom: .3rem; }
+  .card { background: #171b22; border: 1px solid #2a2f3a; border-radius: 10px; padding: 1rem; margin: .6rem 0; }
+  .badge { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+  .LOW { background: #14532d; } .WATCH { background: #713f12; } .HIGH { background: #7f1d1d; } .CRITICAL { background: #991b1b; outline: 2px solid #f87171; }
+  .alert-CRITICAL { border-left: 4px solid #f87171; } .alert-HIGH { border-left: 4px solid #f59e0b; } .alert-INFO { border-left: 4px solid #38bdf8; }
+  table { width: 100%; border-collapse: collapse; } td, th { padding: .4rem .3rem; border-bottom: 1px solid #2a2f3a; text-align: left; font-size: .92rem; }
+  pre { white-space: pre-wrap; font-size: .85rem; background: #171b22; padding: 1rem; border-radius: 10px; }
+  .muted { color: #9aa3b2; font-size: .85rem; } a { color: #7cc4ff; }
+</style>
+</head>
+<body>
+<h1>🛰️ LongTail Sentry</h1>
+<p class="muted">24/7 sentinel for a Solana wallet — risk screening, news impact, alerts. <span id="meta"></span></p>
+<div id="alerts"></div>
+<h2>Portfolio</h2>
+<div id="portfolio"></div>
+<h2>Holdings &amp; risk</h2>
+<div id="holdings"></div>
+<h2>News touching your holdings</h2>
+<div id="news"></div>
+<h2>Latest brief</h2>
+<pre id="brief">Loading…</pre>
+<p class="muted">Data by <a href="https://www.coingecko.com/" target="_blank" rel="noreferrer">CoinGecko API</a>.
+Risk scores are computed by LongTail Sentry from CoinGecko data — they are not CoinGecko fields.</p>
+<script src="app.js"></script>
+</body>
+</html>
