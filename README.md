@@ -72,10 +72,13 @@ make sense on Solana.
 
 ## Screenshots
 
-_TODO — capture once the CoinGecko API key arrives and live mode is on:_
-1. Dashboard — portfolio + risk table (live data)
-2. Dashboard — CRITICAL alert for a risky holding
-3. Terminal — one `--once` cycle with the cited brief
+Captured 12 Dec 2026 in mock mode (labelled in both shots) — the free
+Analyst API key is still in CoinGecko internal review (ticket #29332), so
+fixtures shaped like real API responses drive the same code path.
+
+![Dashboard — alerts, portfolio, holdings & risk, news (mock mode)](docs/dashboard-mock.png)
+
+![Terminal — one `--once` cycle with the cited brief (mock mode)](docs/terminal-brief-mock.png)
 
 ## Attribution
 
@@ -85,5 +88,9 @@ CoinGecko fields.
 
 ## Status
 
-Scaffolded 9 Dec 2026. Mock mode verified end-to-end (`npm run check`).
-Live mode pending the free Analyst API key (access form submitted, awaiting email).
+Built 9 Dec 2026 for the Long Tail hackathon. Mock mode verified end-to-end
+12 Dec 2026 (`MOCK=1 node src/run.js --once`: full brief, MOON flagged
+CRITICAL 92/100, 4 news items matched, state diff fires only 2 new alerts).
+Live mode pending the free Analyst API key (access form submitted; claim in
+CoinGecko internal review, ticket #29332, forwarded 9 Dec). Going live is
+one env var: set `COINGECKO_API_KEY`.
